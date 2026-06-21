@@ -1,8 +1,10 @@
 import React from 'react';
 import { CONFIG } from '../config';
+import { playClickSound } from '../utils/sound';
 
 export default function Hero() {
   const handleStart = () => {
+    playClickSound();
     const nextSection = document.getElementById('gallery-section');
     if (nextSection) {
       nextSection.scrollIntoView({ behavior: 'smooth' });

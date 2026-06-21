@@ -1,14 +1,17 @@
 import React, { useState } from 'react';
 import { CONFIG } from '../config';
+import { playClickSound } from '../utils/sound';
 
 export default function Gallery() {
   const [selectedPhoto, setSelectedPhoto] = useState(null);
 
   const openModal = (photo) => {
+    playClickSound();
     setSelectedPhoto(photo);
   };
 
   const closeModal = () => {
+    playClickSound();
     setSelectedPhoto(null);
   };
 

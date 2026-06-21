@@ -1,6 +1,16 @@
 // Configurations for the Birthday Gift Website
 // You can edit the text, dates, captions, and contents here easily!
 
+import memory1 from './assets/memory1.jpeg';
+import memory2 from './assets/memory2.jpeg';
+import memory3 from './assets/memory3.jpeg';
+import memory4 from './assets/memory4.jpeg';
+import memory5 from './assets/memory5.jpeg';
+import memory6 from './assets/memory6.jpeg';
+import memory7 from './assets/memory7.jpeg';
+import memory8 from './assets/memory8.jpeg';
+import bgMusic from './assets/Nadin Amizah - Kekal.mp3';
+
 export const CONFIG = {
   // Title / Hero details
   hero: {
@@ -9,53 +19,51 @@ export const CONFIG = {
     buttonText: "Open My Gift 🎁"
   },
 
-  // Background Music path (needs to be inside public/music/)
   music: {
-    src: "/music/bg-music.mp3",
-    title: "Lofi Cozy Dream - Background Music"
+    src: bgMusic,
+    title: "Nadin Amizah - Kekal"
   },
 
   // Gallery Section - Minimal 8 photos
-  // Photos are loaded from public/images/
   gallery: [
     {
       id: 1,
-      src: "/images/photo1.jpg",
+      src: memory1,
       caption: "Senyum favoritku yang selalu mencerahkan hari-hariku. 😊"
     },
     {
       id: 2,
-      src: "/images/photo2.jpg",
+      src: memory2,
       caption: "Momen manis saat kita tertawa lepas bersama. ❤️"
     },
     {
       id: 3,
-      src: "/images/photo3.jpg",
+      src: memory3,
       caption: "Setiap petualangan bersamamu adalah memori terbaik. 🗺️"
     },
     {
       id: 4,
-      src: "/images/photo4.jpg",
+      src: memory4,
       caption: "Saat-saat sederhana yang terasa begitu istimewa ketika bersamamu. ☕"
     },
     {
       id: 5,
-      src: "/images/photo5.jpg",
+      src: memory5,
       caption: "Tatapan matamu yang selalu membuatku merasa tenang dan dicintai. ✨"
     },
     {
       id: 6,
-      src: "/images/photo6.jpg",
+      src: memory6,
       caption: "Momen tak terduga yang selalu sukses bikin kita tersenyum manis. 🌸"
     },
     {
       id: 7,
-      src: "/images/photo7.jpg",
+      src: memory7,
       caption: "Bersandar di bahumu adalah tempat ternyaman di seluruh dunia. 🧸"
     },
     {
       id: 8,
-      src: "/images/photo8.jpg",
+      src: memory8,
       caption: "Untuk hari ini, esok, dan selamanya, aku ingin terus membuat memori indah denganmu. 🎂"
     }
   ],
@@ -84,7 +92,7 @@ export const CONFIG = {
     {
       date: "Pertama Kali Jalan Bersama",
       title: "Our First Date 🍦",
-      description: "Gugup tapi sangat bahagia. Obrolan hangat, tawa canggung, dan es krim yang mencair jadi saksi bisu hari itu.",
+      description: "Gugup tapi sangat bahagia. Obrolan hangat, tawa canggung, dan kopi yang menjadi saksi bisu hari itu.",
       iconType: "spark"
     },
     {

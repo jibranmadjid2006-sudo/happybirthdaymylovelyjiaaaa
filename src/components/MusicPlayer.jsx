@@ -1,5 +1,6 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { CONFIG } from '../config';
+import { playClickSound } from '../utils/sound';
 
 export default function MusicPlayer() {
   const [isPlaying, setIsPlaying] = useState(false);
@@ -52,6 +53,7 @@ export default function MusicPlayer() {
 
   const togglePlay = () => {
     if (!audioRef.current) return;
+    playClickSound();
     if (isPlaying) {
       audioRef.current.pause();
       setIsPlaying(false);

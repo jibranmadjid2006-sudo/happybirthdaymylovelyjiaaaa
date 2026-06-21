@@ -1,5 +1,6 @@
 import React, { useState, useRef, useEffect } from 'react';
 import { CONFIG } from '../config';
+import { playClickSound } from '../utils/sound';
 
 // 5x5 Mini Pixel Heart Map for Confetti
 const MINI_HEART = [
@@ -18,7 +19,8 @@ export default function SpecialGift() {
   const particlesRef = useRef([]);
 
   const handleOpen = () => {
-    if (isOpen) return; // Only trigger once
+    if (isOpen) return;
+    playClickSound();
     setIsOpen(true);
     
     // Slide up card after lid animation
@@ -132,7 +134,7 @@ export default function SpecialGift() {
   return (
     <section id="gift-section" className="gift-section">
       <div className="container gift-container">
-        <h2 className="section-title">Special Gift Box 🎁</h2>
+        <h2 className="section-title">Selamat Ulang Tahun Kanza Fathiya Agustin. World will be forever know ur name, trully from my heart I would love to say I love u everyday. Happy Birthday Love</h2>
         
         <div className="gift-interactive-area">
           {/* Canvas for particle burst */}
@@ -296,7 +298,7 @@ export default function SpecialGift() {
           top: 40px;
           width: 100%;
           max-width: 450px;
-          z-index: 5;
+          z-index: 15;
           animation: cardSlideUp 0.7s cubic-bezier(0.175, 0.885, 0.32, 1.2);
         }
 

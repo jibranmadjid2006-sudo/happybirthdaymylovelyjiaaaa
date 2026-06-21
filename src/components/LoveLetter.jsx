@@ -1,10 +1,23 @@
 import React, { useState } from 'react';
 import { CONFIG } from '../config';
+import { playClickSound } from '../utils/sound';
+import envelopeSfx from '../assets/envelope.mp3';
+
+const envelopeAudio = new Audio(envelopeSfx);
 
 export default function LoveLetter() {
   const [isOpen, setIsOpen] = useState(false);
 
   const toggleEnvelope = () => {
+    playClickSound();
+    if (!isOpen) {
+      envelopeAudio.currentTime = 0;
+      envelopeAudio.play().catch(() => {});
+      setTimeout(() => {
+        envelopeAudio.pause();
+        envelopeAudio.currentTime = 0;
+      }, 1000);
+    }
     setIsOpen(!isOpen);
   };
 
